@@ -2,7 +2,7 @@
 
 Compare two language models on identical coding, reasoning and cybersecurity tasks.
 
-**Live demo:** ADD-YOUR-STREAMLIT-LINK
+**Live demo:** https://ai-modelbench-beeampxiram6p6zxjqgyuf.streamlit.app/
 
 ![Comparison screen](docs/compare.png)
 ![Results and charts](docs/results.png)
