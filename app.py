@@ -16,7 +16,7 @@ import reporting
 from benchmarks import SYSTEM_PROMPT, TASKS, Task
 from security import safe_markdown, validate_prompt
 
-load_dotenv()
+load_dotenv(override=True)
 st.set_page_config(page_title="AI ModelBench", page_icon="🧪", layout="wide")
 
 
@@ -241,3 +241,5 @@ Results are not a general model ranking.
 **Privacy:** prompts go to Google and/or OpenRouter. Free tiers may use them to
 improve services, so never enter personal, confidential or secret data.
 """)
+
+
